@@ -1,1 +1,1 @@
-Welcome to the 2023-co-kirikiri wiki!
+🐘 코끼리끼리 (Co KiriKiri) 팀을 소개합니다!
