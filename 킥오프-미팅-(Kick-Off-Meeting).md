@@ -29,17 +29,18 @@
 <br>
 
 ## ✔️ 우테코 크루들에게 물어보기
-leader vs follower 어떤 유형이신가요?
+### leader vs follower 어떤 유형이신가요?
 
-- **투표 결과**
+**투표 결과** 
+
+<img src="https://file.notion.so/f/s/0d2049ce-f722-4200-9693-1fb9cfe6b566/Untitled.png?id=3457cd70-513f-4845-b47e-d4f9492aa36f&table=block&spaceId=f329a069-4f97-4a7c-b435-db90caa9b26b&expirationTimestamp=1688112000000&signature=qFA8ZOQbn9stvxKuh7jgx91IMx7rDcgmrdHug3YN0SI&downloadName=Untitled.png"
+width = "400px" height="400px">
     
-    ![20230629_104851.jpg](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/2e5ad3d6-2050-4af8-a1d7-4864fa3668ee/20230629_104851.jpg)
-    
-    - **CREATOR vs FOLLOWER**
-        - 14표 vs 55표
-    - 기타 의견
-        - 스터디원은 아니지만 부스터디원 정도 하고 싶어요
-        - 어떤 것이든 귀찮아서 참여 안 할 것 같아요
+- **CREATOR vs FOLLOWER**
+  - 14표 vs 55표
+  - 기타 의견
+    - 스터디원은 아니지만 부스터디원 정도 하고 싶어요
+    - 어떤 것이든 귀찮아서 참여 안 할 것 같아요
     
 - **서비스에서 어떤 것을 중점으로 다뤄야 할지**
     - 좋은 컨텐츠, 만들어져 있는 컨텐츠를 제공하는 만큼 질이 좋아야 함
@@ -59,8 +60,6 @@ leader vs follower 어떤 유형이신가요?
 
 ## **스터디 관련**
 
-- 
-    - 스터디원 어떻게 모집을 하시나요?
 - **스터디원 어떻게 모집을 하시나요?**
     - 모집을 직접 하지는 않고, 권유를 받았다. 커리큘럼이 좋게 느껴져서 참여하게 되었다.
     - 지인 중에 같은 관심사를 가지고 있는 사람들에 대해 모집했다. 아는 사람들로 스터디원을 구성했을 때는 쉬고 싶을 때 좀 더 편하게 말할 수 있다는 장점이 있었다.
