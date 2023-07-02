@@ -24,7 +24,7 @@
 <br>
 
 ## **팀 그라운드룰 🎯**
-<img src="https://file.notion.so/f/s/8d01254e-b8a9-4b5a-b01c-6257d7e7f121/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2023-06-30_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_5.27.27.png?id=7ed6f971-2707-454d-a211-49faf58c15df&table=block&spaceId=f329a069-4f97-4a7c-b435-db90caa9b26b&expirationTimestamp=1688205600000&signature=395cFtciZZ3QcY7HjuvQAbn9ipHym679ANry6KdQX14&downloadName=%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA+2023-06-30+%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE+5.27.27.png"
+<img src="https://media.discordapp.net/attachments/1124968725771194468/1124976067225067561/image2.png"
 width="800px" height="550px">
 
 ### 개발 문화
