@@ -26,6 +26,13 @@
 - **main**
     - 최종적으로 백엔드 + 프론트엔드
 
+- develop-backend / develop-client로 각 feature에 대한 팀별 PR -> merge 진행
+- develop의 안정성이 보장되면 beta로 1차 merge
+- beta에서 발생한 오류는 이슈 할당 후 fix/{issue_number} 브랜치를 통해 수정 후 PR -> merge
+- beta의 안정성이 보장되면 release로 2차 merge
+- release에서 발생한 오류는 이슈 할당 후 hotfix-{issue_number}로 수정 후 PR -> merge
+- release 안정성 보장 시 버전별 관리 진행 
+
 ---
 
 ## 커밋 메시지 포맷
